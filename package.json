@@ -7,7 +7,7 @@
         "test": "node --test tests-js/*.test.mjs"
     },
     "dependencies": {
-        "@codemirror/commands": "^6.8.0",
+        "@codemirror/commands": "^6.11.2",
         "@codemirror/lang-json": "^6.0.1",
         "@codemirror/lang-yaml": "^6.1.2",
         "@codemirror/lint": "^6.8.0",
