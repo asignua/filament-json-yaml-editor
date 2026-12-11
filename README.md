@@ -208,6 +208,8 @@ See [CHANGELOG](https://github.com/asignua/filament-json-yaml-editor/blob/main/C
 
 All plugins: <https://filamentphp.com/plugins?q=asign>
 
+This plugin on asign.tech: <https://asign.tech/en/plugins/json-yaml-editor>
+
 Catalogue of free and commercial plugins: <https://asign.tech/en/plugins>
 
 ## License
